@@ -5,12 +5,11 @@ CREATE TABLE Student (
     Gender VARCHAR(10) NOT NULL,
     DepartmentID INT NOT NULL
 );
-
 ALTER TABLE Student
 ADD Email VARCHAR(30);
 
 ALTER TABLE Student
-ADD PhoneNumber BIGINT;
+ADD PhoneNumber INTEGER(10);
 
 DESCRIBE Student;
 
